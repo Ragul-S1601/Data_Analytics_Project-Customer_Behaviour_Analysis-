@@ -12,8 +12,8 @@ Date and revenue fields
 📌 The dataset is loaded and processed using Python.
 
 🛠️ Tools & Technologies
-Python: Pandas, NumPy, Matplotlib, Seaborn
-SQL: PostgreSQL / MySQL / SQL Server
+Python: Pandas
+SQL: PostgreSQL
 Power BI: Dashboard creation & visualization
 Gamma: PPT creation for insights presentation
 Jupyter Notebook: Analysis environment
